@@ -26,10 +26,9 @@ It contains many languages like HTML, CSS, JS and it is a JavaScript IDE
 
 ## Index.html:
 We created an index page which contains static HTML content .
-The page contains paragraphs, headings, unordered list, an ordered list, at least two div & span elements, at least four block, and inline elements.
+This page contains the basic tags like the paragraph, lists such as ordered and unordered lists and few more which helps to understand the basics of Html page.
 ![](https://github.com/sravan9393/SummerSemester_Web/raw/master/ICP1_Web/Documentation/ICP1_index..html)
 
-The page contains paragraphs, headings, unordered list, an ordered list, at least two div & span elements, at least four block, and inline elements.
 
 ## GitDesktop.html:
 
