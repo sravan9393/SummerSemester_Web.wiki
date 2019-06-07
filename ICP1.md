@@ -54,4 +54,4 @@ This is output for CSS page
 #Summary:
 I have learned how to create a static Html page and how to apply CSS
 
-# Name: Sravan Kumar Pagadala, Id :12
+# Name: Sravan Kumar Pagadala, Id: 12
