@@ -27,28 +27,28 @@ It contains many languages like HTML, CSS, JS and it is a JavaScript IDE
 ## Index.html:
 We created an index page which contains static HTML content .
 This page contains the basic tags like the paragraph, lists such as ordered and unordered lists and few more which helps to understand the basics of Html page.
-![](https://github.com/sravan9393/SummerSemester_Web/raw/master/ICP1_Web/Documentation/ICP1_index..html)
+![](https://github.com/sravan9393/SummerSemester_Web/blob/master/ICP1_Web/Output%20Screenshots/ICP1_gitDesktop.PNG?raw=true)
 
 
 ## GitDesktop.html:
 
 This page contains the URL of the image:
 
-![](https://github.com/sravan9393/SummerSemester_Web/raw/master/ICP1_Web/Documentation/ICP1_gitDesktop.PNG)
+![](https://github.com/sravan9393/SummerSemester_Web/blob/master/ICP1_Web/Output%20Screenshots/GitBash_Clone.PNG?raw=true)
 
 ## Task2_Css Page:
 
 This page contains google search and notification and recently closed items
 
-![](https://github.com/sravan9393/SummerSemester_Web/raw/master/ICP1_Web/Documentation/ICP1_Task2_Css.PNG).
+![](https://github.com/sravan9393/SummerSemester_Web/blob/master/ICP1_Web/Output%20Screenshots/ICP1_Task2_Css.PNG?raw=true)
 
 # Outputs:
 
 This is the output for the index.html page
-![](https://github.com/sravan9393/SummerSemester_Web/raw/master/ICP1_Web/Documentation/ICP1_Output%201.PNG)
+![](https://github.com/sravan9393/SummerSemester_Web/blob/master/ICP1_Web/Output%20Screenshots/ICP1_Output%201.PNG?raw=true)
 
 This is output for CSS page
-![](https://github.com/sravan9393/SummerSemester_Web/raw/master/ICP1_Web/Documentation/ICP1_Output2_CSS.PNG)
+![](https://github.com/sravan9393/SummerSemester_Web/blob/master/ICP1_Web/Output%20Screenshots/ICP1_Output2_CSS.PNG?raw=true)
 
 #Summary:
 I have learned how to create a static Html page and how to apply CSS
