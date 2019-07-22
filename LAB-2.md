@@ -125,22 +125,33 @@ Adding the INTERNET ACCESS code in the manifest file for the android application
 3) For Facebook Login User --> User is redirected to the facebook URL login page --> After Successful Login --> Page is redirected to User Profile page where user details are displayed after retrieving them from facebook. 
 
 ## iv. Workflow
+1) First Launching page of the mobile application
+![](https://github.com/sravan9393/SummerSemester_Web/raw/master/LAB-2/Task-2%20Documentation/Login%20page.jpeg)
+
+2) Register page 
+![](https://github.com/sravan9393/SummerSemester_Web/raw/master/LAB-2/Task-2%20Documentation/Register%20page.jpeg)
+
+3) facebook Login page:
+![](https://github.com/sravan9393/SummerSemester_Web/raw/master/LAB-2/Task-2%20Documentation/Facebook%20login%20page.jpeg)
+
+4) After facebook Succesful LogIn:
+![](https://github.com/sravan9393/SummerSemester_Web/raw/master/LAB-2/Task-2%20Documentation/After%20facebook%20login.jpeg)
+
+5) After firebase succesful LogIn:
+![](https://github.com/sravan9393/SummerSemester_Web/raw/master/LAB-2/Task-2%20Documentation/After%20firebase%20login.jpeg)
+
 ## v. Datasets and Parameters
-We have used MongoDB for storing the user details.
+We have used Firebase to store the user logIn details.
 
 # vii. Evaluation & Discussion
-Initially we faced issues with the JWTtoken. We have learnt a lot trying to fix the errors and understand what is going in the backend working.
+Initially we faced issues with the dependency errors. After upgrading Android SDK version to the latest it was solved by following the guidelines it provides during the errors or warnings.
 
 ## viii. Conclusion
-We have learnt how to automatically authorize the user to the main page using JWTtoken(authentication server(middle layer between client and server) before hitting the actual server). 
+We have learnt how to do social login using facebook and twitter. 
 
 ## ix. Links:
 ### Source code: 
-https://github.com/sindhusha-t/web-mobile-programming/tree/master/LAB-2/Task-1%20MEAN%20Authentication/client
-https://github.com/sindhusha-t/web-mobile-programming/tree/master/LAB-2/Task-1%20MEAN%20Authentication/server
+![](https://github.com/sravan9393/SummerSemester_Web/tree/master/LAB-2/Task-2%20Social%20Login%20Android%20Application)
+
 ### Documentation: 
-https://github.com/sindhusha-t/web-mobile-programming/tree/master/LAB-2/Task-1%20MEAN%20Authentication/Documentation
-
-
-
-## Video Link:
+![](https://github.com/sravan9393/SummerSemester_Web/tree/master/LAB-2/Task-2%20Documentation)
