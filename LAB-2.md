@@ -151,7 +151,7 @@ We have learnt how to do social login using facebook and twitter.
 
 ## ix. Links:
 ### Source code: 
-![](https://github.com/sravan9393/SummerSemester_Web/tree/master/LAB-2/Task-2%20Social%20Login%20Android%20Application)
+https://github.com/sravan9393/SummerSemester_Web/tree/master/LAB-2/Task-2%20Social%20Login%20Android%20Application
 
 ### Documentation: 
-![](https://github.com/sravan9393/SummerSemester_Web/tree/master/LAB-2/Task-2%20Documentation)
+https://github.com/sravan9393/SummerSemester_Web/tree/master/LAB-2/Task-2%20Documentation
